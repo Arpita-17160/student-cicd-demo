@@ -1,13 +1,14 @@
-def predict_result(marks):
-    if marks >= 40:
-        return "PASS"
-    else:
-        return "FAIL"
+def celsius_to_fahrenheit(celsius):
+    return (celsius * 9 / 5) + 32
+
+
+def fahrenheit_to_celsius(fahrenheit):
+    return (fahrenheit - 32) * 5 / 9
 
 
 if __name__ == "__main__":
-    marks = 75
-    result = predict_result(marks)
+    celsius = 25
+    fahrenheit = celsius_to_fahrenheit(celsius)
 
-    print("Student Marks:", marks)
-    print("Predicted Result:", result)
+    print("Temperature in Celsius:", celsius)
+    print("Temperature in Fahrenheit:", fahrenheit)
